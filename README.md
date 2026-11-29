@@ -370,6 +370,19 @@ rm -rf /tmp/sc-check
 Requires Python 3 (stdlib only). Design and full implementation plan:
 `docs/superpowers/specs/2026-09-09-session-continuity-design.md`.
 
+## UI/UX Design Quality (`/ux`)
+
+`skills/ux` is a router skill: it tells Claude which UI/UX tools are installed, when each fits, and runs a
+review-and-improve loop (context → critique + audit → prioritized fixes → visual verification) on a project's
+web or mobile UI. Run `/ux` (default: audit & improve), `/ux build <feature>`, `/ux polish <target>`, or
+`/ux setup` (adds a UI/UX section to the project's `CLAUDE.md`).
+
+It relies on:
+- **[Impeccable](https://github.com/pbakaus/impeccable)** (plugin, install per config dir):
+  `claude plugin marketplace add pbakaus/impeccable && claude plugin install impeccable@impeccable --scope user`
+  (prefix with `CLAUDE_CONFIG_DIR=<dir>` for other config dirs). Adds lightweight design-check hooks on Edit/Write.
+- **`skills/web-design-guidelines`**: Vercel's Web Interface Guidelines audit skill, vendored unmodified (MIT). See its `VENDORED.md`.
+
 ## Pooled Playwright Browser Profiles (`pw-pool`)
 
 Persistent, signed-in Playwright browser profiles, grouped into **pools** (one per identity,
