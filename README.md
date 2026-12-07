@@ -112,6 +112,8 @@ After installation, your `~/.claude` directory should contain:
 │   ├── fix-main.md       # Fix main worktree
 │   ├── docs-maintain.md  # Documentation maintenance
 │   └── wrap.md           # Write a session record (any project)
+├── rules/                 # Always-loaded rules (e.g. ui-smells.md: UI guidance for every project)
+├── docs/LLM_UI_SMELLS.md  # UI smells guide, read by /start and the ui-smells rule for UI work
 ├── hooks/                # SessionStart hook (session_context.py) — see Session Continuity
 └── settings.json         # Optional: model and plugin settings (gitignored)
 ```
