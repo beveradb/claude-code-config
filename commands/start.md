@@ -83,6 +83,8 @@ Read key documentation if it exists:
 
 If no docs exist, that's fine - just note it.
 
+**If the task involves user-facing UI** (web pages, app or mobile screens, components, styling, UI copy), also read `~/.claude/docs/LLM_UI_SMELLS.md` now, before designing or writing any UI. Apply it as you build, and run its section 4 checklist before calling the UI done. Skip this for tasks with no UI.
+
 ### Step 5: Summarize and Proceed
 
 Output a brief summary:
